@@ -30,5 +30,6 @@ Thumbs.db
 .idea/
 *.swp
 
-# data
-rag_data
+# data — ignore raw source files, keep db and schema
+rag_data/raw/
+rag_data/etl.py

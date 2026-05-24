@@ -42,7 +42,8 @@ export function useStream() {
       setIsLoading(true)
 
       try {
-        const response = await fetch('/api/ask', {
+        const base = import.meta.env.VITE_API_URL ?? ''
+        const response = await fetch(`${base}/api/ask`, {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ question, history, lang }),
