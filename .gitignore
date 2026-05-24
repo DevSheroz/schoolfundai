@@ -31,5 +31,6 @@ Thumbs.db
 *.swp
 
 # data — ignore raw source files, keep db and schema
+backend/rag_data/raw/
 rag_data/raw/
 rag_data/etl.py

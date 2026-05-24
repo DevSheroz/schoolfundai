@@ -9,7 +9,7 @@ from .tools.query import query_data
 from .tools.chart import create_chart
 from .tools.table import create_table
 
-SCHEMA_PATH = Path(__file__).parents[2] / "rag_data" / "schema.md"
+SCHEMA_PATH = Path(__file__).parents[1] / "rag_data" / "schema.md"
 
 client = AsyncAzureOpenAI(
     api_key=os.getenv("AZURE_GPT4O_KEY"),

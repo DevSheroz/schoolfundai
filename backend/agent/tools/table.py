@@ -2,7 +2,7 @@ import json
 import sqlite3
 from pathlib import Path
 
-DB_PATH = Path(__file__).parents[3] / "rag_data" / "schools.db"
+DB_PATH = Path(__file__).parents[2] / "rag_data" / "schools.db"
 
 
 LLM_PREVIEW_ROWS = 5  # rows included in the tool result the LLM reads
